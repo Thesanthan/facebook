@@ -26,10 +26,10 @@ public class FbStepdef {
     @When("user enters valid username and password")
     public void user_enters_valid_username_and_password() {
         driver.findElement(By.id("email"))
-              .sendKeys("your_email_here");
+              .sendKeys("ertyuiokjhb");
 
         driver.findElement(By.id("pass"))
-              .sendKeys("your_password_here");
+              .sendKeys("rtyuiopo");
     }
 
     @And("clicks on login button")
