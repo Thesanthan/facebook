@@ -10,9 +10,11 @@ import io.cucumber.junit.CucumberOptions;
         glue = "Stepdef",
         monochrome = true,
         plugin = {
-                "pretty",
-                "html:target/cucumber-report.html"
-        }
+    "pretty",
+    "html:target/cucumber-report.html",
+    "json:target/cucumber.json"
+}
+
 )
 public class TestrunnerFb {
 
